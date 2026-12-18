@@ -7,4 +7,6 @@ tipo: "Ponencia"
 por: "Carolina Salinas · CleverClick 360"
 speakers:
   - Carolina Salinas
+slides: 2026/nos-cambio-como-empresa-lo-que-cleverclick-360-aprendio-al-contratar-talento-con-discapacidad.pdf
+video:
 ---

@@ -7,4 +7,6 @@ tipo: "Ponencia"
 por: "Francesca Munda · Directora del CEIDI, Universidad Anáhuac México"
 speakers:
   - Francesca Munda
+slides: 2026/mas-alla-del-acceso-presencia-participacion-y-pertenencia-en-la-educacion-incluyente.pdf
+video:
 ---

@@ -7,4 +7,6 @@ tipo: "Ponencia"
 por: "Karina Bárcena Anguiano · Libre Acceso A.C."
 speakers:
   - Karina Barcena
+slides: 2026/publicar-sin-excluir-buenas-practicas-lineamientos-y-consejos-para-redes-sociales-accesibles.pdf
+video:
 ---

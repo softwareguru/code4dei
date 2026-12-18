@@ -8,4 +8,6 @@ destacada: true
 por: "Jacques Matthias Tapie Amione · Grupo CREATA"
 speakers:
   - Jacques Tapie
+slides: 2026/ajustes-razonables-que-implican-que-le-devuelven-a-la-empresa-y-como-la-tecnologia-asistiva-los-hace-posibles.pdf
+video:
 ---

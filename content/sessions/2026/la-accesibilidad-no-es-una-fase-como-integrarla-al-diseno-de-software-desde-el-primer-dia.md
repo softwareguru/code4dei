@@ -7,4 +7,6 @@ tipo: "Ponencia"
 por: "Itzel Molina · Especialista en accesibilidad digital y DesignOps"
 speakers:
   - Itzel Molina
+slides: 2026/la-accesibilidad-no-es-una-fase-como-integrarla-al-diseno-de-software-desde-el-primer-dia.pdf
+video:
 ---

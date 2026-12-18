@@ -7,4 +7,6 @@ tipo: "Ponencia"
 por: "Lou Arreola · Linkenium Consulting"
 speakers:
   - Lourdes Arreola
+slides: 2026/reclutar-sin-barreras-consejos-para-cada-etapa-del-proceso-mas-talento-mejores-equipos-cero-barreras.pdf
+video:
 ---
